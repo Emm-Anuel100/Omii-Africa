@@ -1,0 +1,6 @@
+# robots.txt for Omiafrica.com
+
+User-agent: *
+Disallow:
+
+Sitemap: https://www.omiafrica.com/sitemap.xml

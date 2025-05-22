@@ -1,0 +1,8 @@
+services:
+  travelwebsite:
+    image: travelwebsite
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+
+      

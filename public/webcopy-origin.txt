@@ -1,0 +1,2264 @@
+Uri: https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=Tenor+Sans:wght@400&subset=latin,latin-ext&display=swap
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\css2-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0wcHy5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0wcHy5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0xCHi5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0xCHi5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0xCHy5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0xCHy5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0xwHy5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0xwHy5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0ycGC5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0ycGC5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0ylGC5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0ylGC5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0zCGC5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0zCGC5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0zCHy5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0zCHy5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0zrGC5X.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGShv5HMAFg6IuGlBNMjxLsC66ZMtb8hyW62x0zrGC5X.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mj0QiqXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mj0QiqXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mj6AiqXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mj6AiqXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjDw-qXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjDw-qXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjDw6qXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjDw6qXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjjw-qXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjjw-qXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjjwiqXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjjwiqXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjpgiqXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjpgiqXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjPQ-qXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjPQ-qXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/intertight/v7/NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjUQ-qXA.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\intertight\v7\NGSnv5HMAFg6IuGlBNMjxJEL2VmU3NS7Z2mjUQ-qXA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQdpEA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQdpEA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQEZEA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQEZEA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQEZYA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQEZYA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQkZcA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQkZcA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQkZYA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQkZYA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQo5YA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQo5YA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQOJEA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQOJEA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQT5EA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQT5EA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/kumbhsans/v22/c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQz5YA8Q.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\kumbhsans\v22\c4mP1n92AsfhuCq6tVsaoIx1LQICk0boNoq0SjlDfnzKo-bF3mdQz5YA8Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/tenorsans/v19/bx6ANxqUneKx06UkIXISr3I.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\s\tenorsans\v19\bx6ANxqUneKx06UkIXISr3I.ttf
+Content Type: font/ttf
+
+Uri: https://secure.gravatar.com/avatar/a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa?s=120&d=mm&r=g
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\avatar\a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa.png
+Content Type: image/png
+
+Uri: https://secure.gravatar.com/avatar/a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa?s=180&d=mm&r=g
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\avatar\a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa-3.png
+Content Type: image/png
+
+Uri: https://secure.gravatar.com/avatar/a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa?s=240&d=mm&r=g
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\avatar\a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa-2.png
+Content Type: image/png
+
+Uri: https://secure.gravatar.com/avatar/a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa?s=90&d=mm&r=g
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\avatar\a60801b3672649dd8b00ea9ef3177826addf93eaf922667ade637729cb218baa-1.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/about/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\about\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/author/trx_admin/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\author\trx_admin\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/author/trx_admin/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\author\trx_admin\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/author/trx_admin/page/2/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\author\trx_admin\page\2\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/blog/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\blog\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/blog/page/2/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\blog\page\2\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/boost-travel-bookings-with-effective-marketing/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\boost-travel-bookings-with-effective-marketing\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/boost-travel-bookings-with-effective-marketing/?replytocom=8
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\boost-travel-bookings-with-effective-marketing\index-1.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/boost-travel-bookings-with-effective-marketing/?replytocom=9
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\boost-travel-bookings-with-effective-marketing\index-2.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/boost-travel-bookings-with-effective-marketing/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\boost-travel-bookings-with-effective-marketing\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/category/destinations/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\destinations\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/category/destinations/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\destinations\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/category/experiences/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\experiences\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/category/experiences/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\experiences\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/category/marketing/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\marketing\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/category/marketing/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\marketing\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/category/service/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\service\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/category/service/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\service\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/category/sustainability/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\sustainability\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/category/sustainability/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\category\sustainability\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/comments/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\comments\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/contact/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\contact\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/creating-seamless-travel-experiences-with-smart-tools/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\creating-seamless-travel-experiences-with-smart-tools\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/creating-seamless-travel-experiences-with-smart-tools/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\creating-seamless-travel-experiences-with-smart-tools\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/creating-unforgettable-travel-experiences/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\creating-unforgettable-travel-experiences\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/creating-unforgettable-travel-experiences/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\creating-unforgettable-travel-experiences\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/data-driven-insights-for-better-customer-service/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\data-driven-insights-for-better-customer-service\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/data-driven-insights-for-better-customer-service/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\data-driven-insights-for-better-customer-service\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/mastering-travel-planning-for-better-trips/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\mastering-travel-planning-for-better-trips\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/mastering-travel-planning-for-better-trips/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\mastering-travel-planning-for-better-trips\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/proven-methods-to-enhance-guest-satisfaction/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\proven-methods-to-enhance-guest-satisfaction\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/proven-methods-to-enhance-guest-satisfaction/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\proven-methods-to-enhance-guest-satisfaction\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tag/branding/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\branding\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tag/branding/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\branding\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tag/efficiency/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\efficiency\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tag/efficiency/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\efficiency\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tag/insights/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\insights\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tag/insights/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\insights\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tag/marketing/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\marketing\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tag/marketing/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\marketing\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tag/planning/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\planning\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tag/planning/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\planning\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tag/trends/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\trends\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tag/trends/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tag\trends\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/the-role-of-sustainable-travel-in-tourism/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\the-role-of-sustainable-travel-in-tourism\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/the-role-of-sustainable-travel-in-tourism/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\the-role-of-sustainable-travel-in-tourism\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/top-travel-trends-to-watch-this-year/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\top-travel-trends-to-watch-this-year\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/top-travel-trends-to-watch-this-year/feed/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\top-travel-trends-to-watch-this-year\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://travel.elementra.themerex.net/tour-details/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tour-details\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/tours/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\tours\index.htm
+Content Type: text/html
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\css\widget-divider.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\css\widget-heading.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\css\widget-image.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\css\widget-social-icons.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/css/widget-text-editor.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\css\widget-text-editor.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\js\frontend-modules.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\js\frontend.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\js\webpack.runtime.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\css\all.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\css\v4-shims.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.29.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\js\v4-shims.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot?
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot?
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot?
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.ttf
+Content Type: application/octet-stream
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\swiper\v8\css\swiper.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\elementor\assets\lib\swiper\v8\swiper.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/metform/public/assets/css/text-editor.css?ver=3.9.8
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\metform\public\assets\css\text-editor.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/metform/public/assets/lib/cute-alert/cute-alert.js?ver=3.9.8
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\metform\public\assets\lib\cute-alert\cute-alert.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/metform/public/assets/lib/cute-alert/style.css?ver=3.9.8
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\metform\public\assets\lib\cute-alert\style.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/assets/frontend.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\assets\frontend.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/assets/frontend.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\assets\frontend.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/assets/isotope/isotope.pkgd.min.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\assets\isotope\isotope.pkgd.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Accordion/assets/Accordion.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Accordion\assets\Accordion.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Accordion/assets/Accordion.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Accordion\assets\Accordion.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/AdvancedTitle/assets/AdvancedTitle.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\AdvancedTitle\assets\AdvancedTitle.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/AdvancedTitle/assets/AdvancedTitle.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\AdvancedTitle\assets\AdvancedTitle.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Counter/assets/Counter.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Counter\assets\Counter.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Counter/assets/Counter.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Counter\assets\Counter.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Counter/assets/odometer/odometer-theme-default.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Counter\assets\odometer\odometer-theme-default.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Counter/assets/odometer/odometer.min.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Counter\assets\odometer\odometer.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/IconList/assets/IconList.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\IconList\assets\IconList.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/NavMenu/assets/NavMenu.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\NavMenu\assets\NavMenu.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/NavMenu/assets/NavMenu.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\NavMenu\assets\NavMenu.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Posts/assets/Posts.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Posts\assets\Posts.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Posts/assets/Posts.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Posts\assets\Posts.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/PostTitle/assets/PostTitle.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\PostTitle\assets\PostTitle.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/TeamMember/assets/TeamMember.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\TeamMember\assets\TeamMember.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Testimonials/assets/Testimonials.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Testimonials\assets\Testimonials.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/addons/elementor-widgets/classes/Widgets/Testimonials/assets/Testimonials.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\addons\elementor-widgets\classes\Widgets\Testimonials\assets\Testimonials.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/components/cpt/layouts/shortcodes/menu/superfish.min.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\components\cpt\layouts\shortcodes\menu\superfish.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/font-icons/css/trx_addons_icons.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\font-icons\css\trx_addons_icons.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/font-icons/font/trx_addons_icons.eot?67690418
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\font-icons\font\trx_addons_icons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/font-icons/font/trx_addons_icons.svg?67690418
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\font-icons\font\trx_addons_icons.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/font-icons/font/trx_addons_icons.ttf?67690418
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\font-icons\font\trx_addons_icons.ttf
+Content Type: application/octet-stream
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/font-icons/font/trx_addons_icons.woff2?67690418
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\font-icons\font\trx_addons_icons.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/font-icons/font/trx_addons_icons.woff?67690418
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\font-icons\font\trx_addons_icons.woff
+Content Type: font/woff
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/images/colorpicker_morecolors.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\images\colorpicker_morecolors.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/images/preloader.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\images\preloader.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/images/transparent.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\images\transparent.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/trx_addons.animations.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\trx_addons.animations.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/__responsive.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\__responsive.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/css/__styles.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\css\__styles.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/js/magnific/jquery.magnific-popup.min.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\js\magnific\jquery.magnific-popup.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/js/magnific/magnific-popup.min.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\js\magnific\magnific-popup.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/js/tweenmax/GSAP/3.12.2/gsap.min.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\js\tweenmax\GSAP\3.12.2\gsap.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_addons/js/__scripts.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_addons\js\__scripts.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/css/animation.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\css\animation.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/css/trx_demo_icons.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\css\trx_demo_icons.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/font/trx_demo_icons.eot?69233146
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\font\trx_demo_icons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/font/trx_demo_icons.svg?69233146
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\font\trx_demo_icons.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/font/trx_demo_icons.ttf?69233146
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\font\trx_demo_icons.ttf
+Content Type: application/octet-stream
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/font/trx_demo_icons.woff2?69233146
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\font\trx_demo_icons.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/font-icons/font/trx_demo_icons.woff?69233146
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\font-icons\font\trx_demo_icons.woff
+Content Type: font/woff
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/css/trx_demo_panels.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\css\trx_demo_panels.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/plugins/trx_demo/js/trx_demo_panels.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\plugins\trx_demo\js\trx_demo_panels.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/images/preloader.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\images\preloader.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/js/__scripts.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\js\__scripts.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/font-icons/css/fontello.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\font-icons\css\fontello.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/font-icons/font/fontello.eot?87124065
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\font-icons\font\fontello.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/font-icons/font/fontello.svg?87124065
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\font-icons\font\fontello.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/font-icons/font/fontello.ttf?87124065
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\font-icons\font\fontello.ttf
+Content Type: application/octet-stream
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/font-icons/font/fontello.woff2?87124065
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\font-icons\font\fontello.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/font-icons/font/fontello.woff?87124065
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\font-icons\font\fontello.woff
+Content Type: font/woff
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/style.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\style.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/__custom.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\__custom.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/__plugins.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\__plugins.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/__responsive.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\__responsive.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/__single-responsive.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\__single-responsive.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/css/__single.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\css\__single.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/skins/travel/skin.js
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\skins\travel\skin.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-content/themes/elementra/style.css
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\themes\elementra\style.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-1024x751.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-1024x751.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-1536x1126.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-1536x1126.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-300x220.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-300x220.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-370x271.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-370x271.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-410x230.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-410x230.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-410x301.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-410x301.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-768x563.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-768x563.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21-924x678.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21-924x678.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-21.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-21.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-1477x1536.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-1477x1536.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-288x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-288x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-370x385.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-370x385.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-410x230.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-410x230.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-410x426.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-410x426.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-768x799.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-768x799.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-924x961.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-924x961.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22-985x1024.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22-985x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-22.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-22.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-1024x751.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-1024x751.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-1536x1126.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-1536x1126.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-300x220.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-300x220.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-370x271.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-370x271.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-410x230.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-410x230.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-410x301.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-410x301.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-768x563.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-768x563.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23-924x678.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23-924x678.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-23.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-23.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-288x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-288x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-370x385.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-370x385.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-410x230.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-410x230.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-410x427.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-410x427.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-768x799.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-768x799.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-924x961.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-924x961.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55-984x1024.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55-984x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/custom-img-55.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\custom-img-55.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-1024x576.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-1024x576.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-1536x864.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-1536x864.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-300x169.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-300x169.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-370x208.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-370x208.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-410x231.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-410x231.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-768x432.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-768x432.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/08/image-07.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\08\image-07.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/09/banner.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\09\banner.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/11/cropped-favicon-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\11\cropped-favicon-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/11/cropped-favicon-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\11\cropped-favicon-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/12/logo-light-retina.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\12\logo-light-retina.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/12/logo-light.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\12\logo-light.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/12/logo-retina.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\12\logo-retina.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2024/12/logo.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2024\12\logo.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-01-224x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-01-224x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-01-370x495.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-01-370x495.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-01-410x549.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-01-410x549.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-01-765x1024.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-01-765x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-01-768x1028.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-01-768x1028.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-01.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-01.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-02-224x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-02-224x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-02-370x495.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-02-370x495.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-02-410x549.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-02-410x549.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-02-765x1024.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-02-765x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-02-768x1028.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-02-768x1028.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-02.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-02.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-03-224x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-03-224x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-03-370x495.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-03-370x495.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-03-410x549.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-03-410x549.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-03-765x1024.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-03-765x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-03-768x1028.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-03-768x1028.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-03.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-03.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-04-231x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-04-231x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-04-370x480.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-04-370x480.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-04-410x532.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-04-410x532.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-04.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-04.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-05-231x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-05-231x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-05-370x480.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-05-370x480.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-05-410x532.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-05-410x532.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-05.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-05.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-06-231x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-06-231x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-06-370x480.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-06-370x480.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-06-410x532.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-06-410x532.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-06.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-06.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-07-231x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-07-231x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-07-370x480.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-07-370x480.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-07-410x532.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-07-410x532.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-07.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-07.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-08.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-08.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-09.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-09.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-12-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-12-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-12-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-12-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-12-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-12-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-12-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-12-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-12.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-12.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-13-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-13-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-13-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-13-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-13-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-13-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-13-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-13-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-13.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-13.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-14-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-14-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-14-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-14-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-14-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-14-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-14-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-14-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-14.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-14.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-15-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-15-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-15-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-15-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-15-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-15-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-15-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-15-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-15.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-15.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-16-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-16-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-16-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-16-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-16-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-16-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-16-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-16-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-16.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-16.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-17-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-17-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-17-300x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-17-300x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-17-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-17-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-17-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-17-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-17.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-17.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-18-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-18-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-18-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-18-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-18.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-18.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-19-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-19-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-19-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-19-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-19.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-19.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-20-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-20-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-20-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-20-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-20.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-20.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25-1024x397.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25-1024x397.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25-300x116.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25-300x116.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25-370x143.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25-370x143.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25-410x159.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25-410x159.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25-768x298.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25-768x298.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25-924x358.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25-924x358.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-25.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-25.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-26-228x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-26-228x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-26-370x487.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-26-370x487.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-26.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-26.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-27-228x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-27-228x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-27-370x487.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-27-370x487.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-27.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-27.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-28-234x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-28-234x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-28-370x474.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-28-370x474.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-28-410x526.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-28-410x526.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-28.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-28.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-29-300x269.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-29-300x269.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-29-370x332.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-29-370x332.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-29-410x368.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-29-410x368.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-29.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-29.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-30-234x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-30-234x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-30-370x474.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-30-370x474.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-30-410x526.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-30-410x526.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-30.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-30.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-31-300x269.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-31-300x269.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-31-370x332.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-31-370x332.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-31-410x368.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-31-410x368.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-31.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-31.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-32-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-32-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-32-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-32-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-32.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-32.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-1024x437.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-1024x437.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-1536x656.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-1536x656.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-300x128.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-300x128.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-370x158.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-370x158.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-410x175.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-410x175.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-768x328.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-768x328.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33-924x395.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33-924x395.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-33.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-33.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-36-300x236.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-36-300x236.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-36-370x292.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-36-370x292.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-36-410x323.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-36-410x323.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-36-768x605.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-36-768x605.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-36.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-36.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-37-300x236.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-37-300x236.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-37-370x292.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-37-370x292.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-37-410x323.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-37-410x323.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-37-768x605.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-37-768x605.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-37.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-37.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-38-300x236.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-38-300x236.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-38-370x292.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-38-370x292.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-38-410x323.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-38-410x323.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-38-768x605.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-38-768x605.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-38.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-38.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-39-300x236.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-39-300x236.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-39-370x292.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-39-370x292.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-39-410x323.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-39-410x323.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-39-768x605.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-39-768x605.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-39.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-39.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-40-273x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-40-273x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-40-370x406.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-40-370x406.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-40-410x450.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-40-410x450.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-40.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-40.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-41-273x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-41-273x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-41-370x406.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-41-370x406.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-41-410x450.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-41-410x450.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-41.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-41.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-42-273x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-42-273x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-42-370x406.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-42-370x406.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-42-410x450.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-42-410x450.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-42.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-42.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-43.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-43.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-45-300x276.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-45-300x276.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-45-370x341.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-45-370x341.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-45-410x378.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-45-410x378.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-45.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-45.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46-1024x397.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46-1024x397.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46-300x116.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46-300x116.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46-370x143.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46-370x143.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46-410x159.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46-410x159.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46-768x298.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46-768x298.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46-924x358.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46-924x358.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-46.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-46.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-47-300x236.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-47-300x236.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-47-370x292.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-47-370x292.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-47-410x323.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-47-410x323.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-47-768x605.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-47-768x605.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-47.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-47.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-48-260x300.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-48-260x300.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-48-370x427.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-48-370x427.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-48-410x473.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-48-410x473.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-48.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-48.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-49.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-49.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-50-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-50-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-50-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-50-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-50.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-50.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-56-213x300.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-56-213x300.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-56-370x521.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-56-370x521.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-56-410x577.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-56-410x577.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-56-727x1024.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-56-727x1024.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-56.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-56.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-57-285x300.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-57-285x300.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-57-370x390.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-57-370x390.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-57-410x432.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-57-410x432.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/custom-img-57.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\custom-img-57.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/deco-mountains.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\deco-mountains.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-1024x576.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-1024x576.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-1536x864.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-1536x864.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-300x169.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-300x169.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-370x208.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-370x208.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-410x231.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-410x231.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-768x432.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-768x432.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-01.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-01.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-1024x576.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-1024x576.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-150x150.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-150x150.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-1536x864.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-1536x864.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-300x169.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-300x169.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-370x208.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-370x208.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-370x370.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-370x370.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-410x231.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-410x231.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-768x432.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-768x432.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-90x90.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-90x90.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-02.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-02.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-1024x576.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-1024x576.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-1536x864.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-1536x864.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-300x169.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-300x169.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-370x208.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-370x208.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-410x231.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-410x231.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-768x432.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-768x432.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-03.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-03.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-1024x576.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-1024x576.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-1290x725.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-1290x725.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-1536x864.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-1536x864.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-300x169.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-300x169.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-370x208.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-370x208.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-410x231.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-410x231.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-768x432.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-768x432.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04-924x520.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04-924x520.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/image-04.jpg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\image-04.jpg
+Content Type: image/jpeg
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/partner-dark-1.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\partner-dark-1.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/partner-dark-2.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\partner-dark-2.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/partner-dark-3.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\partner-dark-3.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/partner-dark-4.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\partner-dark-4.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/partner-dark-5.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\partner-dark-5.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/2025/02/partner-dark-6.png
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\2025\02\partner-dark-6.png
+Content Type: image/png
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/css/custom-apple-webkit.min.css?ver=1747733563
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\css\custom-apple-webkit.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1747733563
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\css\custom-frontend.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/css/custom-widget-icon-box.min.css?ver=1747733563
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\css\custom-widget-icon-box.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/css/custom-widget-icon-list.min.css?ver=1747733563
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\css\custom-widget-icon-list.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1747733569
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\css\roboto.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1747733572
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\css\robotoslab.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://travel.elementra.themerex.net/wp-includes/css/dist/block-library/style.min.css?ver=6.8.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\css\dist\block-library\style.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/comment-reply.min.js?ver=6.8.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\comment-reply.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\imagesloaded.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\jquery\jquery-migrate.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\jquery\jquery.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\jquery\ui\core.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\mediaelement\mediaelement-and-player.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=6.8.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\mediaelement\mediaelement-migrate.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\mediaelement\mediaelementplayer-legacy.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/mediaelement/mejs-controls.svg
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\mediaelement\mejs-controls.svg
+Content Type: image/svg+xml
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=6.8.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\mediaelement\wp-mediaelement.min.css
+Content Type: text/css
+
+Uri: https://travel.elementra.themerex.net/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=6.8.1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-includes\js\mediaelement\wp-mediaelement.min.js
+Content Type: application/javascript
+
+Uri: https://travel.elementra.themerex.net/wp-json/
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fabout%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fabout%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fboost-travel-bookings-with-effective-marketing%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-10
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fboost-travel-bookings-with-effective-marketing%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-11
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fcontact%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-8
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fcontact%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-9
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fcreating-seamless-travel-experiences-with-smart-tools%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-24
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fcreating-seamless-travel-experiences-with-smart-tools%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-25
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fcreating-unforgettable-travel-experiences%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-16
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fcreating-unforgettable-travel-experiences%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-17
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fdata-driven-insights-for-better-customer-service%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-20
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fdata-driven-insights-for-better-customer-service%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-21
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fmastering-travel-planning-for-better-trips%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-18
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fmastering-travel-planning-for-better-trips%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-19
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fproven-methods-to-enhance-guest-satisfaction%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-22
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fproven-methods-to-enhance-guest-satisfaction%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-23
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fthe-role-of-sustainable-travel-in-tourism%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-12
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Fthe-role-of-sustainable-travel-in-tourism%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-13
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Ftop-travel-trends-to-watch-this-year%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-14
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Ftop-travel-trends-to-watch-this-year%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-15
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Ftour-details%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-6
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Ftour-details%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-7
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Ftours%2F
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-4
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/oembed/1.0/embed?url=https:%2F%2Ftravel.elementra.themerex.net%2Ftours%2F&format=xml
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\oembed\1.0\embed-5
+Content Type: text/xml
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/categories/23
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\categories\23
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/categories/24
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\categories\24
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/categories/25
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\categories\25
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/categories/27
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\categories\27
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/categories/28
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\categories\28
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/pages/2439
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\pages\2439
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/pages/2715
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\pages\2715
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/pages/2853
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\pages\2853
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/pages/2856
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\pages\2856
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/pages/2891
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\pages\2891
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/100
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\100
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/43
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\43
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/70
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\70
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/75
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\75
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/80
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\80
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/85
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\85
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/90
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\90
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/posts/95
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\posts\95
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/tags/41
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\tags\41
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/tags/42
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\tags\42
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/tags/43
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\tags\43
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/tags/44
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\tags\44
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/tags/45
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\tags\45
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/tags/46
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\tags\46
+Content Type: application/json
+
+Uri: https://travel.elementra.themerex.net/wp-json/wp/v2/users/1
+File Name: C:\Downloaded Web Sites\travel.elementra.themerex.net\wp-json\wp\v2\users\1
+Content Type: application/json
+
